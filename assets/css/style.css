@@ -1,0 +1,21 @@
+.content-page-1 {
+    min-height: 100vh;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: blueviolet;
+    color: white;
+}
+.content-page-3 {
+    min-height: 100vh;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: rgb(80, 5, 255);
+    color: white;
+}
+.content-page-2 {
+    min-height: 100vh;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: white;
+    color: black;
+}
